@@ -10,3 +10,4 @@ git switch -c <branch name>    creates and switch to new branch.
 git checkout <branch>  switch branch
 git checkout -b <branch name> create and switch to new branch
 git push origin main/current branch.
+git marge
