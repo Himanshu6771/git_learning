@@ -1,11 +1,12 @@
 what is branch?
 Branch is an independent line of developement .
-it allows developers to work on repositoriesand make changes without affecting main branch/code base.
+it allows developers to work on repositories and make changes without affecting main branch/code base.
 git branch => shows current branch
-git branch <branch name>
+git branch <branch name> to create new branch
 git switch -to switch another branch.
 git branch -d <branch name>     delete branch from local
 git branch -  D <branch name>    forced delete
 git switch -c <branch name>    creates and switch to new branch.
 git checkout <branch>  switch branch
 git checkout -b <branch name> create and switch to new branch
+git push origin main/current branch.
